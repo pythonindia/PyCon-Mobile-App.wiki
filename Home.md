@@ -39,8 +39,12 @@ The list items are as follows::
  7) User can submit the feedback of the session via app.
 
 Items 1 & 2:: Schedule for each day::
-    Usecase: 
-        Volunteers and Organizers could use it for keeping track 
+
+    Usecase:
+
+        - Volunteers and Organizers could use it for keeping track of the current track.
+        - Attendees could use it to select which talks they want to attend.
+        
           
 
 How is the app going to be used?
