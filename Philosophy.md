@@ -1,5 +1,4 @@
-Philosophy
-===========
+
 The purpose of this document is to clarify the main details of the app
 
 Name: PyCon India Mobile App 
@@ -19,8 +18,8 @@ Let's first try and answer the following questions::
 What is the main purpose of the app?
 ------------------------------------
 
-Just having a app for the sake of having a app is useless unless it actually serves a prupose.
-If it does not serve a purpose apart from just existing for the sake of it, we might as well not do it atall.
+Just having a app for the sake of having a app is useless unless it actually serves a purpose.
+If it does not serve a purpose apart from just existing for the sake of it, we might as well not do it at all.
 
 1) It should usefull to the volunteers/attendees.
 2) It should help automate stuff that otherwise can not be simply automated.
