@@ -3,6 +3,8 @@ Dev Sprint #1
 
 Author::Mukul Chauhan
 
+Original Article [here](https://docs.google.com/document/d/1iCSGMg2ZA5l4aOqe2wcs9i-MymnhgfgepXerO6uM4ig/)
+
 > Purpose of this dev sprint was to get people familiarized with Kivy basics.
 
 Date: August 5th 2017
@@ -46,10 +48,15 @@ if __name__ == '__main__':
     MyApp().run()
 ```
 
+Output
+------
+
+
 
 Easy huh? It’s a big button with text “Hello World!” in it. But i want to do something with that button, lets change the button text according to its state. If the button is normal the text will be “Hello” and of button in pressed the text will be world.
 
 Code ⇒
+```
 from kivy.app import App
 from kivy.lang import Builder
 class MyApp(App):
@@ -61,13 +68,17 @@ Button
     
 if __name__ == '__main__':
     MyApp().run()
-
+```
 Output ⇒
 
 Taking a step ahead (2 page App)
+--------------------------------
+
 This this part we created an App with two pages. First page had a button “goto 2” and second page had a button “goto 1”, which worked accordingly. All the functionality was embedding in the kivy code.
 
 Code ⇒ 
+
+```
 from kivy.app import App
 from kivy.lang import Builder
 
@@ -94,6 +105,8 @@ ScreenManager
 if __name__ == '__main__':
     MyApp().run()
 
+```
+
 Output ⇒
 
 
@@ -104,6 +117,8 @@ All that kivy code and python in a single file can be a big mess but good part i
 If you don’t want to save the file with my.kv name Kivy won’t be able to recognize the .kv file it needs to reads from so you will need to load the file manually.
 
 Code ⇒
+
+```
 from kivy.app import App
 from kivy.lang import Builder
 
@@ -114,9 +129,11 @@ class MyApp(App):
 
 if __name__ == '__main__':
     MyApp().run()
+```
 
 My.kv file ⇒
 
+```
 #:import FadeTransition kivy.uix.screenmanager.FadeTransition
 ScreenManager
     id: sm
@@ -132,6 +149,6 @@ ScreenManager
         Button
             text: 'goto 1'
             on_release: sm.current = 'sc1'
-
+```
 
 Output of this is same as of previous app, we just separated the kivy code from the python code. This way it looks clean and simple.
