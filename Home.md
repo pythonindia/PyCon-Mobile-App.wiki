@@ -5,7 +5,7 @@ TOC
 -----
 
 1. [Philosophy](https://github.com/pythonindia/PyCon-Mobile-App/wiki/Philosophy)
-2. Installation Instructions
+2. [Installation Instructions](https://github.com/pythonindia/PyCon-Mobile-App/wiki/Installation)
 3. [Contributing](https://github.com/pythonindia/PyCon-Mobile-App/wiki/Contributing)
 
 Dev Sprint Summaries/Blog Posts
