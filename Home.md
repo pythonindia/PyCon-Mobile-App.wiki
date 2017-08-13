@@ -35,4 +35,10 @@ PyCon-Mobile-App
 
 ```
 
-Step 2: 
+Step 2: Design And Architecture of the project
+
+Keeping in mind the following items::
+
+- UI Design of the app [ref](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/tools/raw_assets/Wire-frame.png)
+- Features [ref](https://github.com/pythonindia/PyCon-Mobile-App/issues/32)
+- Usage pattern of the app  
