@@ -35,10 +35,62 @@ PyCon-Mobile-App
 
 ```
 
+This is the current app structure,
+Currently the main.py just has the following data.
+
+```
+from kivy.app import App
+
+
+class EventsApp(App):
+    '''This is our entry point for the application
+    '''
+
+    def on_pause(self):
+        # allow the app to pause on android and ios
+        # set this to False if you do not want that.
+        return True
+
+    def on_resume(self):
+        pass
+
+# is our app running as main or is it being imported as a module?
+if __name__ == '__main__':
+    # our app is running as main
+    # let us instantiate the app and run it.
+    EventsApp().run()
+```
+
+So this gives you just one simple blank window with nothing in there.
+
 Step 2: Design And Architecture of the project
+==============================================
 
 Keeping in mind the following items::
 
 - UI Design of the app [ref](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/tools/raw_assets/Wire-frame.png)
 - Features [ref](https://github.com/pythonindia/PyCon-Mobile-App/issues/32)
 - Usage pattern of the app  
+
+
+Saturday August 19: We will be sending out a mail to each volunteer group asking for their input on how they want to use the app. This should help us get a better idea of how to have the app designed.
+
+Till that we will be starting with a basic app loads basic screens
+
+The SplashScreen
+=================
+
+Starting from the blank screen in step one,
+The first thing that happens in our app should be the display of logo on splash screen.
+
+Let's first add a `load_screen` method in our main.py.
+This method would be used/called by anyplace in our app
+to load a screen in any given `ScreenManager`.
+
+Now what is a `ScreenManager`?
+
+A `ScreenManager` is a `Widget` that houses multiple screens that can be loaded in it.
+using different types of transitions, for more info in the subjects please look at
+https://kivy.org/docs/api-kivy.uix.screenmanager.html
+
+
