@@ -115,9 +115,22 @@ class EventsApp(App):
        return root
 ```
 
+Now What is a root widget?
+
+Consider a Tree
+      0    This is our root 
+    /   \
+  0      0
+ / \    / \
+0   0  0   0
+
+A root widget in terms of the UI tree is the widget
+that sits at top of everything under it.
+
+At any given time app.root points to one root widget
+by default this is the one returned by the build method.
 
 
 Let's first add a `load_screen` method in our main.py.
 This method could be used/called by anyplace in our app
 to load a screen in any given `ScreenManager`.
-
