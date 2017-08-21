@@ -133,7 +133,12 @@ that sits at top of everything under it.
 At any given time app.root points to one root widget
 by default this is the one returned by the build method.
 
+Now that we understand what is a root widget, and that we
+have `ScreenManager` as our current root of the app, we can
+move forward to creating screens for this manager.
 
 Let's first add a `load_screen` method in our main.py.
-This method could be used/called by anyplace in our app
+This method could be used/called by any place in our app
 to load a screen in any given `ScreenManager`.
+
+What is a Screen ?
