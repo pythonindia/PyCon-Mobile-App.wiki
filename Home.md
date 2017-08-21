@@ -81,11 +81,8 @@ The SplashScreen
 =================
 
 Starting from the blank screen in step one,
-The first thing that happens in our app should be the display of logo on splash screen.
 
-Let's first add a `load_screen` method in our main.py.
-This method would be used/called by anyplace in our app
-to load a screen in any given `ScreenManager`.
+The first thing that happens in our app should be the display of logo on splash screen.
 
 Now what is a `ScreenManager`?
 
@@ -93,4 +90,34 @@ A `ScreenManager` is a `Widget` that houses multiple screens that can be loaded 
 using different types of transitions, for more info in the subjects please look at
 https://kivy.org/docs/api-kivy.uix.screenmanager.html
 
+What is a `splash screen`?
+
+(Wiki) https://en.wikipedia.org/wiki/Splash_screen has a good explanation.
+Basically it is a Image + Logo, anything that gives the user a idea of what the product does.
+Some splash screens include versions some do not, look at the wiki for more details.
+
+Now that every one knows what's a splash screen and a `ScreenManager`, let's make sure that
+the `root` Widget of our app is a screen Manager.
+
+https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L38
+
+The way we do this is to return `ScreenManager` widget's instance in the `build` method of the `app` class.
+
+```
+class EventsApp(App):
+    '''This is our entry point for the application
+    '''
+    
+    def build(self):
+       from kivy.uix.screenmanager import ScreenManager
+       root = ScreenManager()
+       #return the root widget here
+       return root
+```
+
+
+
+Let's first add a `load_screen` method in our main.py.
+This method could be used/called by anyplace in our app
+to load a screen in any given `ScreenManager`.
 
