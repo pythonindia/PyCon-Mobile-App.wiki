@@ -9,7 +9,7 @@ Original Article [here](https://docs.google.com/document/d/1iCSGMg2ZA5l4aOqe2wcs
 
 Date: August 5th 2017
 
-Venue: Innovacers co working space
+Venue: Empowerers co working space
 
 
 The meet-up started with a brief introduction about Kivy. As Python can be used to do almost anything then why not our android application ? Kivy is a python library used to make cross platform apps and that is what this meetup was all about, Building the basics that can be used to develop our own PyCon Android app using Kivy. So let’s get started, even if you missed this meetup, follow along you will be good to go. Starting with the Introduction
@@ -124,8 +124,7 @@ from kivy.lang import Builder
 
 class MyApp(App):
     def build(self):
-        self.load_kv('4mykv.kv')	#if not using my.kv as kv filename
-        Pass
+        return self.load_kv('4mykv.kv')	#if not using my.kv as kv filename
 
 if __name__ == '__main__':
     MyApp().run()
