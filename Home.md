@@ -118,11 +118,14 @@ class EventsApp(App):
 Now What is a root widget?
 
 Consider a Tree
+```
+
       0    This is our root 
     /   \
   0      0
  / \    / \
 0   0  0   0
+```
 
 A root widget in terms of the UI tree is the widget
 that sits at top of everything under it.
