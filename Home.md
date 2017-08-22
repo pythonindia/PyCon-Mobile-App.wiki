@@ -167,7 +167,7 @@ This method is supposed to be used like this::
 
 As a example look at this [line](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L45)
 
-What does this function do?
+What does this function do?(Only for advanced users, most people do not need to know how and why this works).
 
 A [module_path](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L27) has been setup before hand to be used by, `load_screen('ScreenName')` for loading the screens, in our case this is `uix/screens`.
 
