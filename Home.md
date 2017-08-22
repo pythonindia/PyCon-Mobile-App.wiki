@@ -143,7 +143,8 @@ Consider a Tree
 ```
 
 A root widget in terms of the UI tree is the widget
-that sits at top of everything under it.
+that sits at top of everything under it and has
+no other widget on top of it.
 
 At any given time app.root points to one root widget
 by default this is the one returned by the build method.
