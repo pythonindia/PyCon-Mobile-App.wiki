@@ -340,3 +340,33 @@ class LogoScreen(Screen):
     	pos_hint: {'center_x': .5, 'center_y': .5}
 '''
 ```
+
+The part that `animates` the widget is this::
+
+```
+...
+    on_enter: 
+        from kivy.animation import Animation
+        Animation(opacity=1, size=(root.width - dp(90), root.height), d=.5).start(logo_img)
+```
+
+So when this screen enters the visible space, a `on_enter` event is called, where we 1) import Animation, 2) set Animation to happen on opacity and size of the widget. We also make sure to set the opacity and size of the widget to 0 &  (0, 0) respectively.
+
+
+**Next steps TODO: Feel free to take up tasks from below**
+
+1) Adding a Navigation Drawer.
+2) Adding a Buttons to Navigation Drawer
+3) Setting ScreensManager inside NavigationDrawer
+4) Getting and sending data as Push Notification(Serverside + Firebase integration)
+5) Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
+  Screens for
+      - Schedule
+      - Speaker Page
+      - Venue
+      - About
+      - Community
+      - Tickets
+      - Open Spaces
+      - Sponsors
+        
