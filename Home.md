@@ -60,6 +60,11 @@ if __name__ == '__main__':
     # let us instantiate the app and run it.
     EventsApp().run()
 ```
+Now run this APP.
+
+```
+python main.py
+```
 
 So this gives you just one simple blank window with nothing in there.
 
@@ -86,7 +91,17 @@ The first thing that happens in our app should be the display of logo on splash 
 
 Now what is a `ScreenManager`?
 
-A `ScreenManager` is a `Widget` that houses multiple screens that can be loaded in it.
+```
+    [ ] Your physical screen
+    [ ] Screen Manager
+[1] [2] [3] Screens 1, 2 & 3
+
+At any given point a screen manager would show you a one of the screens 1, 2 or 3.
+This allows you to have many screens designed and available ready to be brought inside
+the physical screen for display based on any event.
+```
+
+A `ScreenManager` is a `Widget` that houses multiple `screens` that can be loaded in it
 using different types of transitions, for more info in the subjects please look at
 https://kivy.org/docs/api-kivy.uix.screenmanager.html
 
@@ -137,8 +152,40 @@ Now that we understand what is a root widget, and that we
 have `ScreenManager` as our current root of the app, we can
 move forward to creating screens for this manager.
 
-Let's first add a `load_screen` method in our main.py.
+Let's first add a [`load_screen` method](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L54
+) in our main.py.
 This method could be used/called by any place in our app
 to load a screen in any given `ScreenManager`.
 
-What is a Screen ?
+
+This method is supposed to be used like this::
+
+```
+    app_instance.load_screen('ScreenName')
+```
+
+As a example look at this [line](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L45)
+
+What does this function do?
+
+A [module_path](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L27) has been setup before hand to be used by, `load_screen('ScreenName')` for loading the screens, in our case this is `uix/screens`.
+
+So this method, `load_screen` looks for a module `screenname.py` in directory `uix/screens/`, under the directory where main.py resides and imports [it](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L76). 
+
+Then this  imports the class `ScreenName` from that file and [instantiates it](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L78). Then this [adds it to the screen manager instance](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/main.py#L81).
+
+ok, now that we have a method to load a screen in the ScreenManager, we need to create and load our `LogoScreen` or `splash screen`.
+
+Let's create a new dir, `uix` under the `eventsapp` folder, add a blank `__init__.py` in it, so this folder can be imported as a module, then do the same for `uix/screens` folder adding a `__init__.py under it.`. 
+
+```
+cd PyCon-Mobile-App/eventsapp
+mkdir uix
+touch uix/__init__.py
+mkdir uix/screens
+touch uix/screens/__init__.py
+```
+
+Next let's create our `splash screen`.
+
+
