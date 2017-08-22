@@ -78,7 +78,7 @@ Keeping in mind the following items::
 - Usage pattern of the app  
 
 
-Saturday August 19: We will be sending out a mail to each volunteer group asking for their input on how they want to use the app. This should help us get a better idea of how to have the app designed.
+We will be sending out a mail to each volunteer group asking for their input on how they want to use the app. This should help us get a better idea of how to have the app designed.
 
 Till that we will be starting with a basic app loads basic screens
 
