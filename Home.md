@@ -188,4 +188,154 @@ touch uix/screens/__init__.py
 
 Next let's create our `splash screen`.
 
+```
+touch uix/screens/logoscreen.py
+```
 
+Open this file in a editor of your choice.
+
+```
+
+'''
+logo_screen:
+=============
+Display the logo
+'''
+
+from kivy.uix.screenmanager import Screen
+from kivy.lang import Builder
+
+class LogoScreen(Screen):
+    ''' The screen responsible for displaying a Logo, Splash.
+    '''
+    Builder.load_string('''
+<LogoScreen>
+    name: 'LogoScreen'
+''')
+```
+
+Important thing to note here. In order to define the UI of any widget,
+you have to write a rule in KV language denoted by `<NameOfWidget>`.
+
+Let's just keep this blank for now, and just setup the name of the screen.
+Note:: `name: 'LogoScreen'`, part is important and should be the same
+as the name of the class itself.
+
+If we save and run this file, we will see nothing happen, why?
+
+Cause there is nothing inside this screen.
+Let's add the Splash Image.
+
+First let's take the [splash screen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/tools/raw_assets/opening-img.png) from the raw_assets folder,
+add it to our [data/images](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/data/images/background.png) folder.
+
+Next let us design the UI for this screen.
+
+```
+from kivy.uix.screenmanager import Screen
+from kivy.lang import Builder
+
+class LogoScreen(Screen):
+
+   Builder.load_string('''
+<LogoScreen>
+    name: 'LogoScreen'
+    Image
+        source: 'data/images/background.png'
+        allow_stretch: True
+ ''')
+
+```
+
+Let's save this file and run the app.
+
+```
+python main.py
+```
+
+What do you see?
+
+You see a image on the screen but it is not taking up the entire screen.
+
+Furthermore why is this showing us a square window when we should be designing the app for a mobile?
+
+Let's try and emulate a mobile screen.
+
+Using the Screen Mobile
+=======================
+
+
+```
+python main.py -m screen:droid2,portrait
+```
+
+That's a bit better? Screen should now emulate the appearance of a Droid2 mobile in portrait mode.
+
+Next let us add the [PyCon India logo](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/data/images/logo.png)
+
+```
+'''
+logo_screen:
+=============
+Display the logo
+'''
+
+from kivy.uix.screenmanager import Screen
+from kivy.lang import Builder
+
+class LogoScreen(Screen):
+
+   Builder.load_string('''
+<LogoScreen>
+    name: 'LogoScreen'
+    Image
+        source: 'data/images/background.png'
+        allow_stretch: True
+    Image
+    	id: logo_img
+    	source: 'data/images/logo.png'
+    	allow_stretch: True
+    	pos_hint: {'center_x': .5, 'center_y': .5}
+''')
+
+
+```
+
+So, we just add a simple Image on top of the earlier Image,  and make sure it is centered using `pos_hint`.
+
+Animation
+==========
+
+Let's animate the logo.
+
+```
+'''
+logo_screen:
+=============
+Display the logo
+'''
+
+from kivy.uix.screenmanager import Screen
+from kivy.lang import Builder
+
+class LogoScreen(Screen):
+
+   Builder.load_string('''
+<LogoScreen>
+    name: 'LogoScreen'
+    on_enter:
+        from kivy.animation import Animation
+        Animation(opacity=1, size=(root.width - dp(90), root.height), d=.5).start(logo_img)
+    Image
+        source: 'data/images/background.png'
+        allow_stretch: True
+    Image
+    	id: logo_img
+    	opacity: 0
+    	source: 'data/images/logo.png'
+    	allow_stretch: True
+    	size_hint: None, None
+    	size: 0, 0
+    	pos_hint: {'center_x': .5, 'center_y': .5}
+'''
+```
