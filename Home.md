@@ -354,19 +354,21 @@ So when this screen enters the visible space, a `on_enter` event is called, wher
 
 
 **Next steps TODO: Feel free to take up tasks from below**
+[Q]: quanon
+[X]: add your name here before taking up the task and add it to the list below
 
-1) Adding a Navigation Drawer.
-2) Adding a Buttons to Navigation Drawer
-3) Setting ScreensManager inside NavigationDrawer
-4) Getting and sending data as Push Notification(Serverside + Firebase integration)
-5) Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
+1) [Q] Adding a Navigation Drawer.
+2) [Q] Adding a Buttons to Navigation Drawer
+3) [] Setting ScreensManager inside NavigationDrawer
+4) [] Getting and sending data as Push Notification(Serverside + Firebase integration)
+5) [] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
   Screens for
-      - Schedule
-      - Speaker Page
-      - Venue
-      - About
-      - Community
-      - Tickets
-      - Open Spaces
-      - Sponsors
+      - [ ] Schedule
+      - [ ] Speaker Page
+      - [ ] Venue
+      - [ ] About
+      - [ ] Community
+      - [ ] Tickets
+      - [ ] Open Spaces
+      - [ ] Sponsors
         
