@@ -262,7 +262,7 @@ Furthermore why is this showing us a square window when we should be designing t
 
 Let's try and emulate a mobile screen.
 
-Using the Screen Mobile
+Using the Screen Module
 =======================
 
 
