@@ -356,21 +356,21 @@ So when this screen enters the visible space, a `on_enter` event is called, wher
 
 **Next steps TODO: Feel free to take up tasks from below**
 
-[x] Adding a Navigation Drawer. [Quanon: Complete][ToDo: Documentation]
-[x] Adding a Buttons to Navigation Drawer [Quanon: ToDo]
-[x] Setting ScreensManager inside NavigationDrawer[Quanon: Copmlete ToDo: Documnetation]
-[ ] Getting and sending data as Push Notification(Serverside + Firebase integration)
-[ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
+* [x] Adding a Navigation Drawer. [Quanon: Complete][ToDo: Documentation]
+* [x] Adding a Buttons to Navigation Drawer [Quanon: ToDo]
+* [x] Setting ScreensManager inside NavigationDrawer[Quanon: Copmlete ToDo: Documnetation]
+* [ ] Getting and sending data as Push Notification(Serverside + Firebase integration)
+* [ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
   
 Screens for::
 
-      - [x] Welcome Screen
-      - [ ] Schedule
-      - [ ] Speaker Page
-      - [ ] Venue
-      - [ ] About
-      - [ ] Community
-      - [ ] Tickets
-      - [ ] Open Spaces
-      - [ ] Sponsors
+      - * [x] Welcome Screen
+*       - [ ] Schedule
+*       - [ ] Speaker Page
+*       - [ ] Venue
+*       - [ ] About
+*       - [ ] Community
+*       - [ ] Tickets
+*       - [ ] Open Spaces
+*       - [ ] Sponsors
         
