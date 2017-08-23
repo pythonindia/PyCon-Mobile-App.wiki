@@ -302,7 +302,8 @@ class LogoScreen(Screen):
 
 ```
 
-So, we just add a simple Image on top of the earlier Image,  and make sure it is centered using `pos_hint`.
+So, we just add a simple Image on top of the earlier Image,  and make sure it is centered using `pos_hint`,
+`pos_hint: {'center_x': .5, 'center_y': .5}` signifies we want the widget to be centered in it's parent.
 
 Animation
 ==========
@@ -354,17 +355,15 @@ So when this screen enters the visible space, a `on_enter` event is called, wher
 
 
 **Next steps TODO: Feel free to take up tasks from below**
-```
-[Q]: quanon
-[X]: add your name here before taking up the task and add it to the list below
-```
 
-1) [Q] Adding a Navigation Drawer.
-2) [Q] Adding a Buttons to Navigation Drawer
-3) [Q] Setting ScreensManager inside NavigationDrawer
-4) [] Getting and sending data as Push Notification(Serverside + Firebase integration)
-5) [] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
-  Screens for
+[x] Adding a Navigation Drawer. [Quanon: Complete][ToDo: Documentation]
+[x] Adding a Buttons to Navigation Drawer [Quanon: ToDo]
+[x] Setting ScreensManager inside NavigationDrawer[Quanon: Copmlete ToDo: Documnetation]
+[ ] Getting and sending data as Push Notification(Serverside + Firebase integration)
+[ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
+  
+Screens for::
+      - [x] Welcome Screen
       - [ ] Schedule
       - [ ] Speaker Page
       - [ ] Venue
