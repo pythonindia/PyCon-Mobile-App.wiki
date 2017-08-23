@@ -363,6 +363,7 @@ So when this screen enters the visible space, a `on_enter` event is called, wher
 [ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
   
 Screens for::
+
       - [x] Welcome Screen
       - [ ] Schedule
       - [ ] Speaker Page
