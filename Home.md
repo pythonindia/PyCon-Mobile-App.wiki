@@ -358,7 +358,7 @@ Adding Navigation Drawer
 
 If we follow the [wireframe](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/tools/raw_assets/Wire-frame.png) the next logical step is to design a NavigationDrawer.
 
-The for this we create a new file named [NavigationScreen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py) in the `uix/screens` folder, make sure to load it by default when the app starts.
+For this we create a new file named [NavigationScreen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py) in the `uix/screens` folder, make sure to load it by default when the app starts.
 
 We do this on the [LogoScreen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/logoscreen.py#L18) once we are done animating the logo.
 
