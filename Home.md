@@ -353,6 +353,42 @@ The part that `animates` the widget is this::
 
 So when this screen enters the visible space, a `on_enter` event is called, where we 1) import Animation, 2) set Animation to happen on opacity and size of the widget. We also make sure to set the opacity and size of the widget to 0 &  (0, 0) respectively.
 
+Adding Navigation Drawer
+=========================
+
+If we follow the [wireframe](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/tools/raw_assets/Wire-frame.png) the next logical step is to design a NavigationDrawer.
+
+The for this we create a new file named [NavigationScreen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py) in the `uix/screens` folder, make sure to load it by default when the app starts.
+
+We do this on the [LogoScreen](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/logoscreen.py#L18) once we are done animating the logo.
+
+Adding Screens
+==============
+To the Navigation Drawer
+
+Now all we need to do is create a simple screen like we [did before](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/aboutscreen.py). This is a simple About Screen with a `Button`.
+
+We load this screen inside the `ScreenManager` inside the [NavigationDrawer](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py#L95)
+
+```
+Button
+    text: 'About'
+    on_release:
+        app.navigation_screen.ids.drawer.toggle_state()
+        app.load_screen('AboutScreen', manager=app.navigation_screen.ids.nav_manager)
+```
+
+Here first, when the About Button, is released, `on_release` we first access the navigation_screen using the `app.navigation_screen` attribute. However where did we set this?
+
+Look at [line No. 99](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py#L99)
+
+Here we set the attribute `app.navigation_screen` when the Screen is first loaded into it's manager.
+
+Ok, now that we have access to the screen, we can access all the `id` under it like [so](https://github.com/pythonindia/PyCon-Mobile-App/blob/master/eventsapp/uix/screens/navigationscreen.py#L94).
+
+so, here we toggle the drawer and load the screen named `AboutScreen`.
+
+That's it, this is how you create and add a new screen.
 
 **Next steps TODO: Feel free to take up tasks from below**
 
@@ -360,7 +396,7 @@ So when this screen enters the visible space, a `on_enter` event is called, wher
 * [x] Adding a Buttons to Navigation Drawer [Quanon: ToDo]
 * [x] Setting ScreensManager inside NavigationDrawer[Quanon: Copmlete ToDo: Documnetation]
 * [ ] Getting and sending data as Push Notification(Serverside + Firebase integration)
-* [ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.
+* [ ] Adding & loading screens to this ScreenManager inside Navigation drawer based on which button was selected.See example above.
   
 Screens for
 
@@ -368,7 +404,7 @@ Screens for
 * [ ] Schedule
 * [ ] Speaker Page
 * [ ] Venue
-* [ ] About
+* [ ] About(10% done)
 * [ ] Community
 * [ ] Tickets
 * [ ] Open Spaces
